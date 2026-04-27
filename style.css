@@ -1,0 +1,137 @@
+html {
+    scroll-behavior: smooth;
+}
+
+body{
+    font-family: "Inika", serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.meni {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+}
+
+.logo{
+    color: white;
+    z-index: 2;
+    font-size: 20px;
+}
+.meni-parts{
+    display: flex;
+    gap: 30px;
+    color: black;
+    font-size: 20px;
+}
+
+
+.circle{
+    width: 700px;
+    height: 800px;
+    background-color: #E4D375;
+    border-radius: 50%;
+    position: absolute;
+    left: -300px;
+    top: -100px;
+    z-index: 1;
+}
+
+.home{
+    position: relative;
+    height: 100vh; 
+    overflow: hidden;
+
+}
+
+.home-img{
+    position: absolute;
+    top: 10px;     
+    left: 100px;    
+    width: 450px;
+    z-index: 2;
+}
+
+.text{
+    position: absolute;
+    top: 90px;
+    right: 80px;
+    width: 500px;
+    z-index: 3;
+}
+
+.text h1 {
+    font-size: 70px;
+}
+
+.text p{
+    font-size: 30px;
+}
+
+.recipes{
+    margin-top: 100px;
+    margin-bottom: 100px;
+    align-items: center;
+}
+
+.recipes h1 {
+    font-size: 50px;
+    text-align: center;
+    color: #E4D375; 
+}
+
+
+.parts {
+    display: flex;
+    gap: 80px;
+    justify-content: center;
+    margin-top: 40px;
+}
+
+.rectangle {
+    width: 250px;
+    height: 400px;
+    border-radius: 15px;
+    overflow: hidden;
+    position: relative;
+    background-color: #E4D375;
+}
+
+.rectangle img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.rectangle h2 {
+    position: absolute;
+    bottom: 10px;
+    left: 10px;
+    color: white;
+    margin: 0;
+}
+
+.about {
+    margin-top: 100px;
+    margin-bottom: 100px;
+    align-items: center;
+    background-color: #E4D375;
+    color: #ffffff;
+}
+
+.about h1{
+    margin-left: 100px;
+    margin-right: 100px;
+    margin-top: 100px;
+    font-size: 70px;
+}
+
+.about p{
+    margin-left: 100px;
+    margin-right: 100px;
+    font-size: 30px;
+}
+
