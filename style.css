@@ -135,3 +135,17 @@ body{
     font-size: 30px;
 }
 
+.meni-parts a {
+    text-decoration: none;
+    color: black;
+    transition: 0.3s;
+}
+
+.meni-parts a:hover {
+    color: #E4D375;
+}
+
+.meni-parts a.active {
+    color: #E4D375;
+    font-weight: bold;
+}
